@@ -1,0 +1,7 @@
+{
+  "name": "Movie Site",
+  "version": "2.3.01",
+  "description": "a site for download Movie",
+  "private": true,
+  "license": "MIT"
+}
